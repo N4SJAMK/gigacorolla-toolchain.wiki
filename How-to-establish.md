@@ -125,7 +125,23 @@ Choosing a user feedback system is a bit more complicated issue. We used UserVoi
 
 ## Mockups
 
-For designing our first piece of software we can use a wide variety of tools. First up, in this guide we introduce NinjaMock. We start up by clicking “start designing now” on the front page, choosing our platform, in this case preferrably www, and then we are already on the design interface. At this point we'd probably want to create and account from the top right corner to maintain our progress. After creating an account you create a new project and again, choose your platform of choice and you're back in program user interface, this time logged in with your account. In this example we created a very simple point of interaction, a big red button you can press. First we take two circles from shapes, one larger than the other, the same height and width per circle. Then we set them on top of each other, set colours from fill brush via menu. You can add labels via basic menu on the left, and make your object clickable by adding a click spot. After that create a new page from the bottom of the page by pressing “add portrait page” button. The easiest way to do what we're about to do here is to select the button and its texts in their entirety and copy them to page 2, but you might want to remove clickable area from your button before copying. Try to set the button on page 2 into same place where it is on your page 1 by following height and vertical movement indicators. After you've done this you can add the clickable area again to page 1 and link it to page 2. Change the texts on page 2 so you can clearly see that the page changes when you click on the link you have created. Now you can preview your page from preview button on upper right corner and see if your mockup works as it should.
+![NinjaMock front page](https://dl.dropboxusercontent.com/u/27852594/Screenshot%20from%202015-11-13%2011%3A09%3A28.png)
+
+![NinjaMock project selection](https://dl.dropboxusercontent.com/u/27852594/Screenshot%20from%202015-11-13%2011%3A10%3A07.png)
+
+![NinjaMock user interface](https://dl.dropboxusercontent.com/u/27852594/Screenshot%20from%202015-11-13%2011%3A10%3A48.png)
+
+![NinjaMock create account](https://dl.dropboxusercontent.com/u/27852594/Screenshot%20from%202015-11-13%2011%3A13%3A44.png)
+
+For designing our first piece of software we can use a wide variety of tools. First up, in this guide we introduce NinjaMock. We start up by clicking “start designing now” on the front page, choosing our platform, in this case preferrably www, and then we are already on the design interface. At this point we'd probably want to create and account from the top right corner to maintain our progress. After creating an account you create a new project and again, choose your platform of choice and you're back in program user interface, this time logged in with your account. 
+
+![Big red button original](https://dl.dropboxusercontent.com/u/27852594/Screenshot%20from%202015-11-13%2012%3A29%3A08.png)
+
+![Big red button well done](https://dl.dropboxusercontent.com/u/27852594/Screenshot%20from%202015-11-13%2012%3A48%3A08.png)
+
+![NinjaMock page linking](https://dl.dropboxusercontent.com/u/27852594/Screenshot%20from%202015-11-13%2012%3A53%3A15.png)
+
+In this example we created a very simple point of interaction, a big red button you can press. First we take two circles from shapes, one larger than the other, the same height and width per circle. Then we set them on top of each other, set colours from fill brush via menu. You can add labels via basic menu on the left, and make your object clickable by adding a click spot. After that create a new page from the bottom of the page by pressing “add portrait page” button. The easiest way to do what we're about to do here is to select the button and its texts in their entirety and copy them to page 2, but you might want to remove clickable area from your button before copying. Try to set the button on page 2 into same place where it is on your page 1 by following height and vertical movement indicators. After you've done this you can add the clickable area again to page 1 and link it to page 2. Change the texts on page 2 so you can clearly see that the page changes when you click on the link you have created. Now you can preview your page from preview button on upper right corner and see if your mockup works as it should.
 
 ## Platform for App Deployment
 
