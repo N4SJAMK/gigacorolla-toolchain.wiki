@@ -9,7 +9,7 @@
      - [Continuous Integration and Deployment](#)
      - [Feedback](#)
      - [Mockups](#)
-     - [Platform for App Deployment](##Platform for App Deployment)
+     - [Platform for App Deployment](https://github.com/N4SJAMK/gigacorolla-toolchain/wiki/How-to-establish#platform-for-app-deployment)
 
 # How to establish your own Corolla production line
 
