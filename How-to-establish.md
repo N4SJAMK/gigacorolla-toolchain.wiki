@@ -3,16 +3,16 @@
 We start by creating necessary services to help us manage passwords and other project information. In this case I use gigapossu@gmail.com as example account to help you get through various phases of service creation.
 
 **Table of Contents**
-- [Password management](https://github.com/N4SJAMK/gigacorolla-toolchain/wiki/How-to-establish#password-management)
+- [Password management](#password-management)
 - [Communication channel](#communication-channel)
-- [Work organization](#)
-- [Diagrams](#)
-- [Tool integrations](#)
-- [Managing the code](#)
-- [Continuous Integration and Deployment](#)
-- [Feedback](#)
-- [Mockups](#)
-- [Platform for App Deployment](https://github.com/N4SJAMK/gigacorolla-toolchain/wiki/How-to-establish#platform-for-app-deployment)
+- [Work organization](#work-organization)
+- [Diagrams](#diagrams)
+- [Tool integrations](#tool-integrations)
+- [Managing the code](#managing-the-code)
+- [Continuous Integration and Deployment](#continuous-integration-and-deployment)
+- [Feedback](#feedback)
+- [Mockups](#mockups)
+- [Platform for App Deployment](#platform-for-app-deployment)
 
 ## Password management
 
