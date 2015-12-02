@@ -1,18 +1,19 @@
+**Table of Contents**
+- [How to establish your own Corolla production line](#)
+     - [Password management](#)
+     - [Communication channel](#)
+     - [Work organization](#)
+     - [Diagrams](#)
+     - [Tool integrations](#)
+     - [Managing the code](#)
+     - [Continuous Integration and Deployment](#)
+     - [Feedback](#)
+     - [Mockups](#)
+     - [Platform for App Deployment](#)
+
 # How to establish your own Corolla production line
 
 We start by creating necessary services to help us manage passwords and other project information. In this case I use gigapossu@gmail.com as example account to help you get through various phases of service creation.
-
-**Table of Contents**
-- [Password management](#)
-- [Communication channel](#)
-- [Work organization](#)
-- [Diagrams](#)
-- [Tool integrations](#)
-- [Managing the code](#)
-- [Continuous Integration and Deployment](#)
-- [Feedback](#)
-- [Mockups](#)
-- [Platform for App Deployment](#)
 
 ## Password management
 
