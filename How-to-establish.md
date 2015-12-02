@@ -2,6 +2,18 @@
 
 We start by creating necessary services to help us manage passwords and other project information. In this case I use gigapossu@gmail.com as example account to help you get through various phases of service creation.
 
+**Table of Contents**
+- [Password management](#)
+- [Communication channel](#)
+- [Work organization](#)
+- [Diagrams](#)
+- [Tool integrations](#)
+- [Managing the code](#)
+- [Continuous Integration and Deployment](#)
+- [Feedback](#)
+- [Mockups](#)
+- [Platform for App Deployment](#)
+
 ## Password management
 
 First useful service we should establish is a password management service. In our case CommonKey has proven itself a good option, but you may also use something else if you want. Just keep in mind that proper password management saves you from a lot of trouble in managing your project passwords.
