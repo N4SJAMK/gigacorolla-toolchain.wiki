@@ -1,3 +1,5 @@
+This is a deprecated version of documentation. For newest version, please go to https://github.com/JAMK-IT/reference-product-line/blob/master/README.md
+
 # How to establish your own Corolla production line
 
 We start by creating necessary services to help us manage passwords and other project information. In this case I use gigapossu@gmail.com as example account to help you get through various phases of service creation.
